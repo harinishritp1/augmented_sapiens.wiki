@@ -17,6 +17,3 @@ URL: https://dashboard.heroku.com/pipelines/2f38c4f0-ec70-4766-b7f9-a8f9b510dd48
 Staging: https://augmentedsapiens-staging.herokuapp.com/ 
 
 Prod: https://augmentedsapiens-prod.herokuapp.com/
-
-## Getting Started:
-We are using Unity for developing the frontend and a flask based application for developing the backend. RabbitMQ will be used as the messaging service connecting various api's while PostgreSQL database will be used to store the maintenance requests.
