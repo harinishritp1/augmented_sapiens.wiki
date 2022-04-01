@@ -1,4 +1,4 @@
--# Iteration Planning
+## Iteration Planning
 Iteration  | Sprint period    | Velocity(predicted)   | Velocity(actual)
 ------------- | ------------- | ----------------------| ---------------|
 1  | 3/24 - 3/30 | 10 | 12  
