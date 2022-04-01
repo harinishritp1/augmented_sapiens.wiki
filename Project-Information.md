@@ -4,10 +4,10 @@
 We are developing an Augmented Reality maintenance system where users can raise service requests on their phones by tagging objects (using virtual markers), clicking its picture, and raising a request. The admin team can view all the active maintenance requests and update their status accordingly. The requests are prioritized based on semantic analysis using an inbuilt analyzer.
 
 ## What are you trying to achieve?
-We want to simplify the process of raising and fixing maintenance issues. Many times, in large offices or warehouses, it gets difficult to identify which item is faulty and where it is located. Our app will help the maintenance team to identify the exact location of faulty item and help them order replacement parts beforehand by capturing pictures using Augmented Reality.
+We aim to simplify and quicken the process of fixing maintenance issues. Many times, in large offices or warehouses, it gets difficult to identify which item is faulty and where it is located. Our app assists the maintenance team to identify the exact location of the faulty item and helps them order replacement parts beforehand through virtual anchors placed using Augmented Reality.
 
 ## What technologies are you using?
-The frontend uses Unity to develop mobile application while the backend is a Flask Application deployed on Heroku. The data is made persistent using PostgreSQL.
+The frontend uses the Unity game engine to develop mobile applications while the backend is a Flask Application deployed on Heroku. The data is made persistent using PostgreSQL.
 
 ## How are you deploying your system?
 Our system is deployed on Heroku using a combination of Heroku for automated Continuous Deployment and Github actions for Continuous Integration of build/test runs.
