@@ -1,7 +1,7 @@
 # Project Information
 
 ## What is your project all about?
-We are developing an Augmented Reality maintenance system where users can raise service requests on their phones by tagging objects (using virtual markers), clicking its picture, and raising a request. The admin team can view all the active maintenance requests and update their status accordingly. The requests are prioritized based on semantic analysis using an inbuilt analyzer.
+We are developing an Augmented Reality maintenance system where users can raise service requests on their phones by tagging objects (using virtual markers), clicking its picture, and raising a request. The admin team can view all the active maintenance requests and update their status accordingly. The requests are prioritized based on semantic analysis using a custom-built analyzer.
 
 ## What are you trying to achieve?
 We aim to simplify and quicken the process of fixing maintenance issues. Many times, in large offices or warehouses, it gets difficult to identify which item is faulty and where it is located. Our app assists the maintenance team to identify the exact location of the faulty item and helps them order replacement parts beforehand through virtual anchors placed using Augmented Reality.
