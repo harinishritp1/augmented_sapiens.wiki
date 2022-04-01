@@ -3,7 +3,4 @@ We coordinate through our Slack FSE project channel. We host weekly Iteration me
 
 ## How is work distributed across the team? Who is doing what for each iteration?
 
-Rajshekar G S is working on the frontend mobile application that raises the service requests and is developed using Unity. 
-
-
-Tyler Walker did a lot of the setting up for the boiler plate code, and getting published on Heroku. Currently, we have Adam Haze working on the Data Collector portion of the application, and Alex Orlowski working on Data Analyzer portion of the application. Tyler Walker will be building out the React frontend, and the Node API endpoints to pull the data from MongoDB, I may be getting help from other developers as time permits since this may require a lot of work. Chidima Okafor was going to look into handling our testing. We are collaborating closely, so certain tasks may share work between developers as we realize who needs help.
+Rajshekar G S is working on the frontend mobile application that raises the service requests and is developed using Unity. Saumya Bansal is working on Data collector portion of the application while Harini Thorali is working on the Data analyser part. Aidan Boltan on the other hand will work on testing and making our application robust. We are collectively working on hosting the application on Heroku and updating Pivotal Tracker daily.
