@@ -13,6 +13,6 @@ The frontend uses Unity to develop mobile application while the backend is a Fla
 Our system is deployed on Heroku using a combination of Heroku for automated Continuous Deployment and Github actions for Continuous Integration of build/test runs.
 
 ## What design decisions have you made?
-Use case for a Data Collector: We collect the description of the service request, a picture illustrating the issue (marked by a virtual anchor), and the user's location as coordinates captured via the GPS on the user's smartphone. 
+Use case for a Data Collector: We collect the description of the service request, a picture illustrating the issue (marked by a virtual anchor), and the user's location as coordinates captured via the GPS on the user's smartphone. <br>
 Use case for Data Storage:
 Use case for the Data Analyzer: 
