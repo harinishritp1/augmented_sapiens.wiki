@@ -7,7 +7,7 @@ Iteration  | Sprint period    | Velocity(predicted)   | Velocity(actual)
 4  | 4/14 - 4/20 | 12 | Yet to start |
 
 ## Iteration 1 
-Users would click a picture and raise a service request. Api endpoint will fetch all maintenance requests from the database and inserts a request in rabbitMQ as soon as a new maintenance request is raised. It will then store the maintenance request in the database. <br><br>
+Users can click a picture and raise a service request. Api endpoint will fetch all the maintenance requests from the database and inserts a request in rabbitMQ as soon as a new maintenance request is raised. It will then store the maintenance request in the database. <br><br>
 Velocity -12 Points <br>
 User Story Link : <br>
 https://www.pivotaltracker.com/story/show/181603229 <br>
