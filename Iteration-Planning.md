@@ -14,6 +14,7 @@ https://www.pivotaltracker.com/story/show/181603229 <br>
 https://www.pivotaltracker.com/story/show/181603232 <br>
 https://www.pivotaltracker.com/story/show/181603220 <br>
 https://www.pivotaltracker.com/story/show/181603237 <br>
+Burndown chart : https://www.pivotaltracker.com/charts/v2/projects/2558990/burnup
 ## Iteration 2 
 We setup PostgreSQL database. Api endpoint should be able to process the request received from rabbitMQ.Api endpoint should be able to analyze the priority of the maintenance request based on the request category and description. On the frontend side , Users should be able to view the user and admin login on the mobile app
 Set up  <br><br>
