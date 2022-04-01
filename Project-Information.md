@@ -13,6 +13,6 @@ The frontend uses the Unity game engine to develop a mobile application while em
 Our system is deployed on Heroku using a combination of Heroku for automated Continuous Deployment and Github actions for Continuous Integration of build/test runs.
 
 ## What design decisions have you made?
-Use case for a Data Collector: We collect the description of the service request, a picture illustrating the issue (marked by a virtual anchor), and the user's location as coordinates captured by our app via their device's GPS. <br>
-Use case for Data Storage: The collected data is made persistent using PostgreSQL.
-Use case for the Data Analyzer: The requests are prioritized based on semantic analysis using an inbuilt analyzer. The analyzer uses the Color marker and description provided by the user to sort the requests and fetch the one's needing immediate action on priority.
+- Use case for a Data Collector: We collect the description of the service request, a picture illustrating the issue (marked by a virtual anchor), and the user's location as coordinates captured by our app via their device's GPS. <br>
+- Use case for Data Storage: The collected data is made persistent using PostgreSQL. <br>
+- Use case for the Data Analyzer: The requests are prioritized based on semantic analysis using an inbuilt analyzer. The analyzer uses the marker color and description provided by the user to sort the requests and fetch the ones needing immediate action on priority.
