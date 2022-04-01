@@ -7,7 +7,7 @@ We are developing an Augmented Reality maintenance system where users can raise 
 We aim to simplify and quicken the process of fixing maintenance issues. Many times, in large offices or warehouses, it gets difficult to identify which item is faulty and where it is located. Our app assists the maintenance team to identify the exact location of the faulty item and helps them order replacement parts beforehand through virtual anchors placed using Augmented Reality.
 
 ## What technologies are you using?
-The frontend uses the Unity game engine to develop mobile applications while the backend is a Flask Application deployed on Heroku. The data is made persistent using PostgreSQL.
+The frontend uses the Unity game engine to develop a mobile application while employing the ARFoundation SDK (a Unity abstraction for the android-based ARCore). The backend is a Flask Application deployed on Heroku. The data is made persistent using PostgreSQL.
 
 ## How are you deploying your system?
 Our system is deployed on Heroku using a combination of Heroku for automated Continuous Deployment and Github actions for Continuous Integration of build/test runs.
