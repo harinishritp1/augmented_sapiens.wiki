@@ -2,8 +2,8 @@
 Iteration  | Sprint period    | Velocity(predicted)   | Velocity(actual)
 ------------- | ------------- | ----------------------| ---------------|
 1  | 3/24 - 3/30 | 10 | 12  
-2  | 3/31 - 4/6 | 12 | In progress | 
-3  | 4/7 - 4/13 | 12 | Yet to start |
+2  | 3/31 - 4/6 | 12 | 12 | 
+3  | 4/7 - 4/13 | 12 | In progress |
 4  | 4/14 - 4/20 | 12 | Yet to start |
 
 ## Iteration 1 
@@ -46,4 +46,4 @@ https://www.pivotaltracker.com/story/show/181603222 <br><br>
 [![Screenshot-2022-03-31-at-6-18-05-PM.png](https://i.postimg.cc/SxhqRjGj/Screenshot-2022-03-31-at-6-18-05-PM.png)](https://postimg.cc/GHq6SLV1)
 
 ## Project Expectations
-Currently, we are done with one iteration and will require three more to complete our current backlog. Our first iteration had a velocity of 10 points, but we actually ended up working with velocity of 12 points. We plan to continue this velocity through the future iterations. We are done major components of frontend and backend and currently need to host the API's on Heroku and start with testing and monitoring the endpoints.
+Currently, we are done with two iterations and will require two more to complete our current backlog. Our first iteration had a velocity of 10 points, but we actually ended up working with velocity of 12 points. We plan to continue this velocity through the future iterations. We are done major components of frontend and backend and currently need to host the API's on Heroku and start with testing and monitoring the endpoints.
