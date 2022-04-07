@@ -1,6 +1,6 @@
 ## Iteration 1 (3/24 - 3/30)
 
-[![burndown1.png](https://i.postimg.cc/QCNvQrvG/burndown1.png)](https://postimg.cc/9RSx2sWJ)
+<img width="753" alt="image" src="https://user-images.githubusercontent.com/56473694/162291692-3ba1b68a-64e9-480a-849a-fe05bc01f4fc.png">
 
 ## Iteration 2 (3/31 - 4/6)
 
