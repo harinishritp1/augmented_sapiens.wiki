@@ -5,3 +5,7 @@
 ## Iteration 2 (3/31 - 4/6)
 
 <img width="753" alt="image" src="https://user-images.githubusercontent.com/56473694/162291516-44a887a6-a1d5-4a93-b061-ff509d0ac115.png">
+
+## Iteration 3 (4/7 - 4/13)
+
+[![iter3-burndown.png](https://i.postimg.cc/kGD7zXJm/iter3-burndown.png)](https://postimg.cc/zHZmRNHt)
