@@ -30,7 +30,7 @@ In this iteration, we would set up Unity environment and import necessary packag
 We have also worked on creating test cases for the application. <br>
 Unit testing - We have written 2 unit tests to test our main function which is the analyze_priority function. The first function checks if for given input values, the function returns a non-null character. This test passed. The second unit test checks if the function is performing the logic correctly. It checks if, for a given input, the actual output is the same as expected. This test case also passed.<br>
 Mock testing - We have written a test case which mocks the expected value for the analyze priority function and runs the test. This test passed. <br>
-Integration testing - We are still in the process of writing an integration test which would test the functionality of Rest API and rabbit MQ together. <br><br>
+Integration testing - We have written two test cases to test communication between the Rest API, Messaging Queue, and Worker API. The first test mocks components of Rest's "createticket" method to verify that messages are being passed to the Messaging Queue when tickets are created. The second test verifies that when the Messaging Queue recieves new data, the Worker API updates the database with a priority data. This test currently fails due to a trivial problem with passing in a mocked object. It should be fixed soon. <br><br>
 Velocity -12 Points <br>
 User Story Links : <br>
 https://www.pivotaltracker.com/story/show/181684939 <br>
