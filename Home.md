@@ -34,9 +34,9 @@ Here's a summary of what we have done according to the rubric: <br>
 [DONE] Data persistence of any datastore <br>
 [DONE] Rest collaboration internal or API endpoint <br>
 [DONE] Product environment <br>
-[IN PROGRESS] Integration tests <br>
+[DONE] Integration tests <br>
 [DONE] Using mock objects or any test doubles <br>
-[IN PROGRESS] Continuous integration <br>
+[DONE] Continuous integration <br>
 [IN PROGRESS] Production monitoring + instrumenting <br>
 [NOT STARTED] Acceptance tests <br>
 [DONE] Event collaboration messaging <br>
