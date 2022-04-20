@@ -1,0 +1,20 @@
+We have used pytest to run our test cases.
+```bat
+pytest \test_files\test_unittest.py
+pytest \test_files\test_usingmock.py
+pytest \test_files\test_integration.py
+```
+## Unit Tests
+test_unittest.py - We have written two unit tests for checking the functionality of analyze_priority.  The first one checks if the expected result is a not null value. <br>
+The second test checks if for a given input the output is same as the expected value.
+## Mock Tests
+test_usingmock.py - We have written a mock test using python mock patch to test the analyze_priority functionality. <br>
+## Integration Tests : 
+test_integration.py - We have written two test cases to test communication between the Rest API, Messaging Queue, and Worker API. The first test mocks components of Rest's "createticket" method to verify that messages are being passed to the Messaging Queue when tickets are created. The second test verifies that when the Messaging Queue receives new data, the Worker API updates the database with priority data.
+## Acceptance Tests 
+User : <br>
+|  Description| User Acceptance |
+| --- | --- |
+| Users should be able to click a picture and raise a service request | :heavy_check_mark: | <br>
+| Users should be able to view the user and admin login on the mobile app  | :heavy_check_mark: | <br>
+|Users should be able to change the color of the markers indicating the category of the problem while raising the service request| :heavy_check_mark: |
