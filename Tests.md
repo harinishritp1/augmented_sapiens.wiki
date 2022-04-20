@@ -9,7 +9,7 @@ test_unittest.py - We have written two unit tests for checking the functionality
 The second test checks if for a given input the output is same as the expected value.
 ## Mock Tests
 test_usingmock.py - We have written a mock test using python mock patch to test the analyze_priority functionality. <br>
-## Integration Tests : 
+## Integration Tests  
 test_integration.py - We have written two test cases to test communication between the Rest API, Messaging Queue, and Worker API. The first test mocks components of Rest's "createticket" method to verify that messages are being passed to the Messaging Queue when tickets are created. The second test verifies that when the Messaging Queue receives new data, the Worker API updates the database with priority data.
 ## Acceptance Tests 
 User : <br>
