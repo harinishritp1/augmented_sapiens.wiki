@@ -15,6 +15,7 @@ test_integration.py - We have written two test cases to test communication betwe
 User : <br>
 |  Description| User Acceptance |
 | --- | --- |
-| Users should be able to click a picture and raise a service request | :heavy_check_mark: | <br>
-| Users should be able to view the user and admin login on the mobile app  | :heavy_check_mark: | <br>
-|Users should be able to change the color of the markers indicating the category of the problem while raising the service request| :heavy_check_mark: |
+| [Users should be able to click a picture and raise a service request](https://www.pivotaltracker.com/story/show/181603220) | :heavy_check_mark: | <br>
+| [Users should be able to view the user and admin login on the mobile app](https://www.pivotaltracker.com/story/show/181684917)  | :heavy_check_mark: | <br>
+|[Users should be able to change the color of the markers indicating the category of the problem while raising the service request](https://www.pivotaltracker.com/story/show/181603222)| :heavy_check_mark: |<br>
+|[Users should be able to describe the problem while raising the service request.](https://www.pivotaltracker.com/story/show/181603225)|:heavy_check_mark:|
