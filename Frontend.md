@@ -2,8 +2,8 @@ The frontend uses the **Unity game engine** to develop a mobile application whil
 
 ## Unity
 
-<img width="450" alt="image" src="https://user-images.githubusercontent.com/56473694/164569110-d9102dcd-a533-4635-838b-288f82747f8a.png">
-<img width="450" alt="image" src="https://user-images.githubusercontent.com/56473694/164569052-d3406e8f-8e2c-4fdc-a527-294f24a3fe48.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/56473694/164569110-d9102dcd-a533-4635-838b-288f82747f8a.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/56473694/164569052-d3406e8f-8e2c-4fdc-a527-294f24a3fe48.png">
 
 ## ARFoundation
 
