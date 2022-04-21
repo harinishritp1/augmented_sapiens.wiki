@@ -6,8 +6,8 @@
 
 2. Run test suite
 
-<img width="1440" alt="image" src="https://user-images.githubusercontent.com/56473694/164494915-8f5d4c43-603a-4519-a00f-95abe204bcf7.png">
+<img width="1423" alt="image" src="https://user-images.githubusercontent.com/56473694/164510667-e2a61879-72d9-4226-aca2-a18b8c3accf7.png">
 
 # Continuous Deployment using Heroku 
 
-<img width="960" alt="image" src="https://user-images.githubusercontent.com/56473694/164494509-a762bd62-7f27-48c5-8c40-5bb33b467d30.png">
+<img width="1423" alt="image" src="https://user-images.githubusercontent.com/56473694/164494509-a762bd62-7f27-48c5-8c40-5bb33b467d30.png">
