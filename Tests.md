@@ -15,7 +15,7 @@ pytest \test_files\test_integration.py
 [test_integration.py](https://github.com/harinishritp1/augmented_sapiens/blob/main/test_files/test_integration.py) - We have written two test cases to test communication between the Rest API, Messaging Queue, and the Worker API. The first test mocks components of Rest's "createticket" method to verify that messages are being passed to the Messaging Queue when tickets are initially created. The second test verifies that when the Messaging Queue receives new data, the Worker API updates the database with the priority of the ticket based on the output from the inbuilt analyzer.
 
 ## Acceptance Tests 
-User: Anshuman (Software Engineer , Cisco) <br>
+User: Anshuman (Software Engineer, Cisco) <br>
 |  Description| User Acceptance |
 | --- | --- |
 |[Users should be able to view the user and admin login on the mobile app](https://www.pivotaltracker.com/story/show/181684917)| :heavy_check_mark:| <br>
