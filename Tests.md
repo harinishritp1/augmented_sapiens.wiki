@@ -12,7 +12,7 @@ pytest \test_files\test_integration.py
 [test_usingmock.py](https://github.com/harinishritp1/augmented_sapiens/blob/main/test_files/test_usingmock.py) - We have written a mock test using python mock patch to test the functionality of analyze priority. All test cases pass.
 
 ## Integration Tests  
-[test_integration.py](https://github.com/harinishritp1/augmented_sapiens/blob/main/test_files/test_integration.py) - We have written two test cases to test communication between the Rest API, Messaging Queue, and the Worker API. The first test mocks components of Rest's "createticket" method to verify that messages are being passed to the Messaging Queue when tickets are initially created. The second test verifies that when the Messaging Queue receives new data, the Worker API updates the database with the priority of the ticket based on the output from the inbuilt analyzer.
+[test_integration.py](https://github.com/harinishritp1/augmented_sapiens/blob/main/test_files/test_integration.py) - We have written two test cases to test communication between the Rest API, Messaging Queue, and the Worker API. The first test mocks components of Rest's "createticket" method to verify that messages are being passed to the Messaging Queue when tickets are initially created. The second test verifies that when the Messaging Queue receives new data, the Worker API updates the database with the priority of the ticket based on the output from the inbuilt analyzer. All test cases pass.
 
 ## Acceptance Tests 
 User: Anshuman Krishnakumar (Software Engineer, Cisco) <br>
