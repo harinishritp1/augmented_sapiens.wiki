@@ -8,7 +8,7 @@
 
 ## Iteration 3 (4/7 - 4/13)
 
-[![iter3-burndown.png](https://i.postimg.cc/9ftqdWN0/iter3-burndown.png)](https://postimg.cc/xk8CYSQV)
+<img width="796" alt="image" src="https://user-images.githubusercontent.com/56473694/164498434-d34f4deb-4b9e-4955-ba58-b080dde99568.png">
 
 ## Iteration 4 (4/14 - 4/20)
 
