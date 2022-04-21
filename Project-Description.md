@@ -1,10 +1,10 @@
 # Project Description
 
 ## What is your project all about?
-We are developing an Augmented Reality maintenance application where users can raise service tickets on their phones by tagging objects (using virtual markers), clicking its picture and submitting a request. The admin team can view all the active maintenance requests and update their status accordingly. The requests are prioritized based on semantic analysis using a custom-built analyzer.
+Through our app, users can raise service tickets on their phones by tagging objects (using virtual markers), clicking its picture and submitting a service request. Admin team can view all the active maintenance requests and update their status accordingly. The requests are prioritized based on semantic analysis using a custom-built analyzer.
 
 ## What are you trying to achieve?
-We aim to simplify and quicken the process of fixing maintenance issues. Many times, in large offices or warehouses, it gets difficult to identify which item is faulty and where it is located. Our app assists the maintenance team to identify the exact location of the faulty item and helps them order replacement parts beforehand through virtual anchors placed using Augmented Reality.
+Many times, in large offices or warehouses, it gets difficult to identify which item is faulty and where exactly it’s located. We aim to simplify and quicken the process of fixing maintenance issues. Our app assists the maintenance team to identify the exact location of the faulty item and helps them order replacement parts beforehand, through virtual anchors placed using Augmented Reality.
 
 ## What technologies are you using?
 The frontend uses the Unity game engine to develop a mobile application while employing the ARFoundation SDK (a Unity abstraction for the android-based ARCore). The backend is a Flask Application having two nodes: rest and worker deployed on Heroku. These nodes communicate via CloudAMQP messaging queue. The data is made persistent using PostgreSQL.
