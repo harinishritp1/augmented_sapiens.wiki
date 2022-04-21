@@ -1,4 +1,5 @@
-We have used pytest to run our test cases.
+We have used pytest to run our test cases. The test suite can be executed with [Github Actions Workflow](https://github.com/harinishritp1/augmented_sapiens/actions/workflows/test.yml):
+
 ```bat
 pytest \test_files\test_unittest.py
 pytest \test_files\test_usingmock.py
