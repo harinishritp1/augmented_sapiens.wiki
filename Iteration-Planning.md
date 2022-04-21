@@ -42,4 +42,4 @@ https://www.pivotaltracker.com/story/show/181684923 <br>
 https://www.pivotaltracker.com/story/show/181603225 <br>
 https://www.pivotaltracker.com/story/show/181603222 <br><br>
 
-[![Screenshot-2022-03-31-at-6-18-05-PM.png](https://i.postimg.cc/SxhqRjGj/Screenshot-2022-03-31-at-6-18-05-PM.png)](https://postimg.cc/GHq6SLV1)
+<img width="1165" alt="image" src="https://user-images.githubusercontent.com/56473694/164553611-c5d9277a-5738-48dc-bfb4-fe8e01a7b184.png">
