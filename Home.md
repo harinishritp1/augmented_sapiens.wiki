@@ -21,15 +21,15 @@ Staging: https://augmentedsapiens-staging.herokuapp.com/
 Prod: https://augmentedsapiens-prod.herokuapp.com/
 
 ## Technologies Used:
-Frontend: Unity
-Backend: Flask application
-Languages: C# and Python
-Messaging: CloudAMQP
-Data persistence: Heroku Postgres 
-Build tool: Python build package 
-Testing tool: PyTest and MonkeyPatch
-Project planning: Pivotal Tracker
-Continuous Integration: Github Actions
-Continuous Delivery: Heroku
-Production monitoring: New Relic APM
-Team communication: Slack
+- Frontend: Unity 
+- Backend: Flask application 
+- Languages: C# and Python
+- Messaging: CloudAMQP
+- Data persistence: Heroku Postgres 
+- Build tool: Python build package 
+- Testing tool: PyTest and MonkeyPatch
+- Project planning: Pivotal Tracker
+- Continuous Integration: Github Actions
+- Continuous Delivery: Heroku
+- Production monitoring: New Relic APM
+- Team communication: Slack
